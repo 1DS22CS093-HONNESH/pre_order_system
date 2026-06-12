@@ -1,0 +1,17 @@
+{
+  "name": "smart-restaurant-reservation",
+  "version": "1.0.0",
+  "description": "Full Stack Smart Restaurant & Table Reservation System with AI features",
+  "main": "server.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "seed": "cd backend && npm run seed"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
